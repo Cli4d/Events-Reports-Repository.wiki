@@ -1,8 +1,6 @@
-# Post Event Report [EVENT NAME] [DATE]
+# Post Event Report
 
-## Attendance :dancers:
-
-*Was it well attended? Was there a diverse attendance in terms of gender, socio-economic class, race? Who was attending - students/professionals/a mix?* 
+## Attendance :dancers: 
 
 We are pleased to report that the event was well-attended with a total of 89 people in attendance. Many of the attendees traveled from various regions including Morogoro, Zanzibar, Arusha, Dodoma, Mbeya and Iringa.
 
@@ -51,8 +49,6 @@ Overall, it was a successful event.
 
 ## Any difficulty from attendees obtaining the GitHub Student Developer Pack?
 
-*Did you share the URL, any issues that you wanna report from attendees? 
-
 *Any We're curious how students are using the GitHub Student Developer Pack :smile:*
 
 ## Social Media Drop 
@@ -66,11 +62,4 @@ Overall, it was a successful event.
 ## Photos 
 ![FsEIVoIWcAApgmg(1)](https://user-images.githubusercontent.com/38786848/228796896-62e78bf7-5a4a-44c0-82de-8c19fda31b7b.jpg)
 ![IMG_0453(1)](https://user-images.githubusercontent.com/38786848/228797004-dd1d2ec6-546b-4064-8842-23b3ba6b9def.jpg)
-
 ![IMG_0415(1)](https://user-images.githubusercontent.com/38786848/228797071-b02f8c03-734f-4789-b11d-ca5e6c1636d9.jpg)
-
-
-
-## Summary :thought_balloon:
-
-*Use this section to give your personal overview of the event and how this went for you as a Campus Expert. Would you attend again? Did people talk to you about the program? What kind of vibes did you get for the community?*
