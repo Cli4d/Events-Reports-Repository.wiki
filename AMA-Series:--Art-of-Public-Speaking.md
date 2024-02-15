@@ -1,10 +1,5 @@
 # Post Event Report AMA SERIES: THE ART OF PUBLIC SPEAKING 2022/03/12
 
-**Use this template to fill out a report about your event. You don't need to include all the sections offered below they are there as a guide, just delete the ones that aren't applicable or add new ones if you feel like something is missing.** 
-
-**Remember you can use any markdown features, so feel free to add links to the event & of course, you can use emoji! :sparkles:** 
-
-
 ## Attendance :dancers:
 
 *We had a total attendance of 28. The event was well attended. The audience consisted of a mixture of students and professionals. They mainly consisted of Africans who are of different experiences, newbies, intermediate devs, and even experts.* 
