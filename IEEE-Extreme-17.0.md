@@ -1,11 +1,4 @@
-# Post Event Report Moi University 2023/11/02
-
 # Post Event Report IEEE Extreme 17.0 Moi University 2023/11/02
-
-**Use this template to fill out a report about your event. You don't need to include all the sections offered below they are there as a guide, just delete the ones that aren't applicable or add new ones if you feel like there is something missing.** 
-
-**Remember you can use any markdown features, so feel free to add links to the event & of course you can use emoji! :sparkles:** 
-
 
 ## Attendance :dancers:
 
@@ -51,8 +44,6 @@ I shared the URL with the attendees but didn't have anyone share about any probl
 So far from the talks I have had with students, people love the domains. I had one talk about having shared their portfolio is using the domains shared. I also had people praising the offer for Frontend masters. Especially the frontend web developers. 
 
 ## Social Media Drop 
-
-*Include links here to any posts about the event & your involvement* 
 
 - [Student Branch LinkedIn post](https://www.linkedin.com/posts/ieee-moi-university-student-branch_ieee-xtremecompetition-codingchallenge-activity-7124111998115545088-kFvz?utm_source=share&utm_medium=member_desktop)
 - [Global team linkedin posts](https://www.linkedin.com/company/ieeextreme/)
