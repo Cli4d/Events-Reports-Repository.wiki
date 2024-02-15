@@ -11,7 +11,6 @@ For our speakers, we had Mercy Jillo, Senior Product Manager, Interswitch Group,
 
 ## Venue :school:
 
-*Any comments on the venue, did it work well? Include links to the location if you like.*
 The venue of the event was United States International University - Africa in Nairobi Kenya. ([United States International University Africa](https://goo.gl/maps/eqzGNnN8VFG1YH499)).
 It was an amazing venue. It perfectly suited our needs. For the event, we booked 5 venues at the university. We had a general hall for the keynote and for the event kickoff. We also booked 3 breakout rooms which are usually classes. They had enough space for the breakout rooms and had all the technical equipment required for a successful breakout session
 Lastly, we booked the rooftop lounge. This venue was for the afternoon sessions which were the panel session, the marshmallow game, the talk on GitHub Education and GitHub Campus Expert Program, and the closing remarks. 
@@ -21,8 +20,7 @@ The only issues faced were at the start of the event with the microphone and spe
 
 We had a crazy start to the event that day 😅. We had some major setbacks and logistical issues that we had not foreseen. These issues affected the setup for the event and we ended up setting things up later than we had expected. So the event started about an hour late. This pushed the whole schedule back by approximately 1 hour. But we still managed to make things work out fine
 Also, a day prior to the event, unfortunately, 3 volunteers confirmed they won’t be able to attend the event and help out. So we had to recruit new people to help fill in the gap. Luckily enough, people were more than willing to help out and the new volunteers made a huge impact on the event and its success. 
-For the event, some swags were not enough. We received stickers, umbrellas, and badges + lanyards for the event. We also created our own swags: branded shirts, hoodies, and water bottles. However in our calculation of swags, we forgot to add some of the guests and speakers, this, therefore, made the swags slightly less. But we still managed with what we had. 
-
+For the event, some swags were not enough. We received stickers, umbrellas, and badges + lanyards for the event. We also created our own swags: branded shirts, hoodies, and water bottles. However in our calculation of swags, we forgot to add some of the guests and speakers, this, therefore, made the swags slightly less. But we still managed with what we had.
 
 As for the event budget, everything worked out quite well. The amount provided was more than enough to cater to everything required. We also managed to save up on costs for a bunch of items that cost less than the initial budgeted price. 
 For the event funding, we received the initial 70% of the funds that were crucial in procuring items and paying deposits for various services. Unfortunately, the remaining 30% funding arrived too late for the event. So we had to make alternate plans to bootstrap with the amount we had. We took some items on credit and made pledges to other vendors to pay them afterward. We also used the remaining amount from the initial funds to pay off necessary items like food and catering services. Because of the uncertainty, we had to cut down on some non-essential stuff from the budget just to make do with the amount we had at hand.
