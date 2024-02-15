@@ -1,10 +1,5 @@
 # Post Event Report FLUTTER FESTIVAL NORTHRIFT 2022/04/30
 
-**Use this template to fill out a report about your event. You don't need to include all the sections offered below they are there as a guide, just delete the ones that aren't applicable or add new ones if you feel like there is something missing.** 
-
-**Remember you can use any markdown features, so feel free to add links to the event & of course, you can use emojis! :sparkles:** 
-
-
 ## Attendance :dancers:
 
 *Was it well attended? Was there a diverse attendance in terms of gender, socioeconomic class, and race? Who was attending - students/professionals/a mix?* 
@@ -12,7 +7,7 @@
 
 ## Venue :school:
 
-*Any comments on the venue, did it work well? Include links to the location if you like. The venue was amazing. It was big enough for the projected number of attendees, comfortable, and classy. I liked the fact that it had everything we could need to be integrated into it like a projector, public address system, and others. This made planning and event execution go smoothly.*
+* The venue was amazing. It was big enough for the projected number of attendees, comfortable, and classy. I liked the fact that it had everything we could need to be integrated into it like a projector, public address system, and others. This made planning and event execution go smoothly.*
 
 ## Planning vs Implementation :paperclip:
 
@@ -24,10 +19,9 @@
 
 ## Positives :+1:
 
-- Speakers were amazing and explained things quite well
+- The speakers were amazing and explained things quite well
 - People enjoyed the meal we offered
-- Had my biggest ever attendance in an in-person event (86)
-- 
+- Had my biggest-ever attendance in an in-person event (86)
 
 ## Negatives :-1:
 
@@ -47,11 +41,10 @@
 
 ## What projects did students make with the GitHub Student Developer Pack?
 
-*We were taught about making open source contributions and the power of GitHub Co-Pilot*
+*We were taught about making open-source contributions and the power of GitHub Co-Pilot*
 
 ## Social Media Drop 
 
-*Include links here to any posts about the event & your involvement* 
 [#FlutterFestivalNorthRift](https://twitter.com/hashtag/FlutterFestivalNorthRift?src=hashtag_click)
 
 ## Photos 
