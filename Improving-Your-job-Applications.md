@@ -1,10 +1,5 @@
 # Post Event Report AMA SERIES: IMPROVING YOUR JOB APPLICATIONS 05/02/2022
 
-**Use this template to fill out a report about your event. You don't need to include all the sections offered below they are there as a guide, just delete the ones that aren't applicable or add new ones if you feel like there is something missing.** 
-
-**Remember you can use any markdown features, so feel free to add links to the event & of course you can use emoji! :sparkles:** 
-
-
 ## Attendance :dancers:
 
 *This was my best-attended event so far. The turn up was just amazing. We had an average attendance of about 45 people. The attendance was diverse, we had both males and females. The number of female attendees was still less compared to the male attendees. But the number was more compared to other events I have hosted online. The attendees were mainly students and recent grads. The attendees were mainly from Africa, majorly Kenya and Nigeria, but we had one attendee from India*
