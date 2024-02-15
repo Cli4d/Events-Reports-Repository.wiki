@@ -1,4 +1,4 @@
-# Post Event Report AMA SERIES:DIGITAL NETWORKING SKILLS 25/022022
+# Post Event Report AMA SERIES: DIGITAL NETWORKING SKILLS 25/02/2022
 
 **Use this template to fill out a report about your event. You don't need to include all the sections offered below they are there as a guide, just delete the ones that aren't applicable or add new ones if you feel like there is something missing.** 
 
