@@ -1,10 +1,5 @@
 # Post Event Report AMA series: Mentorship 2022/01/15
 
-**Use this template to fill out a report about your event. You don't need to include all the sections offered below they are there as a guide, just delete the ones that aren't applicable or add new ones if you feel like there is something missing.** 
-
-**Remember you can use any markdown features, so feel free to add links to the event & of course, you can use emoji! :sparkles:** 
-
-
 ## Attendance :dancers:
 
 *We had a total attendance of about 23 people. Most of the attendees were Kenyan. But notably, we had one attendee from Rwanda who also joined in. Many attendees were male and about 1/3 were female. Since our community is on campus, all of the attendees were university students.*
@@ -16,8 +11,6 @@
 ## Planning vs Implementation :paperclip:
 
 *The schedule did change. Earlier we had planned that the speaker gives a presentation for 20mins then we have Q & A for 40 mins. But members started joining the meeting late and we were behind schedule. So we had to do 30 mins of speaker presentation and about 10 mins of Q & A*
-
-*You can also use this section to note anything that wasn't in your original issue.* 
 
 ## Positives :+1:
 - Jason Alba delivered a stellar presentation and many of the attendees liked it
