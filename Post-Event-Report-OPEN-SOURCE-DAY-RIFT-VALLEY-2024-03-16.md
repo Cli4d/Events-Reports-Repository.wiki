@@ -2,7 +2,6 @@
 
 ## Attendance :dancers:
 
-*Was it well attended? Was there a diverse attendance in terms of gender, socio-economic class, and race? Who was attending - students/professionals/a mix?* 
 The event was well attended. More than I expected. We had a whooping attendance of 110 students. The attendees were mainly university-going students with most of them being developers. We had 4 universities from the North Rift region namely Moi University, Kabarak University, University of Eldoret and Egerton University. 
 Female attendees were about 30 and were still the minority. We also had attendees from various skill levels; intermediate and newbies. About 90 were intermediate and expert devs with ease of navigating GitHub and with great knowledge of Open Source. Newbies were about 20 and we had something for them too making the event inclusive for all.
 
@@ -55,24 +54,6 @@ Feedback from the event is as below from the feedback form shared
 ![image](https://github.com/campus-experts/being-an-expert/assets/56266330/3b668c8e-849a-4c90-8502-49371e0af20d)
 
 We got the feedback through a post-event feedback form shared with the attendees
-
-## Any difficulty from attendees obtaining the GitHub Student Developer Pack?
-
-We got to share towards the end of the event about the GitHub Student Developer pack. Apart from this event we have been actively sharing the Student Pack link. I opened up a ticket for some of my schoolmates who had trouble but haven't gotten any help yet. Here are their usernames
-- BevNdombi15
-- Grace-Liz
-- kmuchina
-- Kish-00
-- iemah
-- Habiba-halkano
-- johnmainkinyanjui
-- Dani876-h
-- berylben
-- waynesawe
-- K31vin
-- Nrachy
-- Owendi
-- Oluoko
 
 ## Social Media Drop 
 
